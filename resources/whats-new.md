@@ -4,6 +4,11 @@ The changes people notice, for the App Store's "What's New" (Safari) and the top
 release (the Mac app). Add a section for the next version before releasing it. Without one, the
 release lists the commit subjects instead, which read less well.
 
+## 1.2.7
+
+- The Mac app installs its updates by itself while you're away, so the "update is ready" message no
+  longer comes back after every restart
+
 ## 1.2.6
 
 - Delete your account and the collections synced to it, from the account panel

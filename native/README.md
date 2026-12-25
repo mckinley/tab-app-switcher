@@ -61,7 +61,11 @@ This builds the app, uploads to GitHub Releases, and enables auto-updates for us
 
 - Checks for updates 10 seconds after startup, then hourly
 - Downloads silently in background
-- Installs when app is restarted
+- Installs by itself once the Mac has been idle for 10 minutes or is locked, if none of the app's
+  windows is open. A failed install is tried again a day later
+- Also installs when the app quits, but not when the Mac restarts: macOS shuts down before the
+  installer can start. The menu bar's "Restart to Install Update" installs it right away
+- The installer's log is `~/Library/Caches/com.tabappswitcher.native.ShipIt/ShipIt_stderr.log`
 
 ## Installation (for users)
 

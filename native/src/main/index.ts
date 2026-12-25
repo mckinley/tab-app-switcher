@@ -3,7 +3,7 @@
  * Orchestrates the Electron app lifecycle and wires up modules
  */
 
-import { app, globalShortcut, Notification, systemPreferences } from 'electron'
+import { app, BrowserWindow, globalShortcut, Notification, systemPreferences } from 'electron'
 import { uIOhook, UiohookKey } from 'uiohook-napi'
 import Store from 'electron-store'
 import { exec } from 'child_process'
@@ -544,7 +544,8 @@ function startApp(): void {
   // Setup auto-updater
   setupAutoUpdater({
     onUpdateReady: updateTrayMenu,
-    checkAutomatically: () => appSettingsStore.get('checkUpdatesAutomatically')
+    checkAutomatically: () => appSettingsStore.get('checkUpdatesAutomatically'),
+    canRestart: () => !BrowserWindow.getAllWindows().some((window) => window.isVisible())
   })
 
   // Setup auth handlers

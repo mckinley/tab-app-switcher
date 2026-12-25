@@ -32,7 +32,7 @@ function describeUpdateStatus(status: UpdateStatus): string {
     case "up-to-date":
       return `You have the latest version (${status.version}).`
     case "downloading":
-      return `Downloading version ${status.version}. It installs the next time the app restarts.`
+      return `Downloading version ${status.version}. It installs by itself when you're away from your computer.`
     case "ready":
       return `Version ${status.version} is ready to install.`
     default:
