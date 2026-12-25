@@ -20,7 +20,6 @@ npm run test:e2e         # build extension + native, then Playwright e2e with re
 npm run check            # prettier check + lint:all
 npm run prep             # format + lint:fix; run before committing
 npm run build:all        # tas, site, extension, native
-npm run depcheck         # unused-dependency check per workspace
 npm run generate:icons   # scripts/generate-icons.mjs
 ```
 

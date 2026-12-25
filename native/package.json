@@ -35,22 +35,22 @@
   "dependencies": {
     "@electron-toolkit/preload": "^3.0.2",
     "@electron-toolkit/utils": "^4.0.0",
-    "@types/ws": "^8.18.1",
+    "@types/ws": "^8.18.2",
     "electron-store": "^11.0.2",
-    "electron-updater": "^6.8.11",
-    "uiohook-napi": "^1.5.4",
-    "ws": "^8.18.3"
+    "electron-updater": "^6.8.12",
+    "uiohook-napi": "^1.5.5",
+    "ws": "^8.23.4"
   },
   "devDependencies": {
-    "@electron-toolkit/eslint-config-prettier": "^3.0.0",
+    "@electron-toolkit/eslint-config-prettier": "^3.0.1",
     "@electron-toolkit/eslint-config-ts": "^3.1.0",
     "@electron-toolkit/tsconfig": "^2.0.0",
-    "@vitejs/plugin-react": "^5.0.3",
-    "electron": "45.5.0",
-    "electron-builder": "^26.18.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "electron": "45.8.2",
+    "electron-builder": "^26.18.1",
     "electron-vite": "^4.0.1",
     "eslint-plugin-react": "^7.37.5",
-    "prettier": "^3.7.3",
-    "vite": "^7.2.6"
+    "prettier": "^3.10.3",
+    "vite": "^7.3.8"
   }
 }

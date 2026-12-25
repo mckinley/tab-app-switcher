@@ -8,8 +8,8 @@
     "tc": "tsc --noEmit"
   },
   "devDependencies": {
-    "@playwright/test": "1.63.0",
-    "@types/chrome": "^0.1.32",
-    "ws": "^8.18.3"
+    "@playwright/test": "1.66.1",
+    "@types/chrome": "^0.3.10",
+    "ws": "^8.23.4"
   }
 }
