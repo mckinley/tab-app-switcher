@@ -21,6 +21,7 @@ npm run check            # prettier check + lint:all
 npm run prep             # format + lint:fix; run before committing
 npm run build:all        # tas, site, extension, native
 npm run generate:icons   # scripts/generate-icons.mjs
+npm run deps:update      # update dependencies, rebuild the lockfiles, npm audit (see Dependencies)
 ```
 
 Per-browser extension builds and zips: `npm run build:firefox|edge|safari` and
@@ -104,6 +105,24 @@ Per-browser extension builds and zips: `npm run build:firefox|edge|safari` and
   If only the Safari job of a release fails, fix the cause on `main` and run Actions → Publish
   Safari (`.github/workflows/publish-safari.yml`): it sends that released version's Safari build
   for review, and refuses a version that wasn't released or whose extension code has changed.
+
+## Dependencies
+
+- Update with `npm run deps:update` (`scripts/update-dependencies.mjs`), not `npm update` or
+  `npm audit fix`: npm 10 crashes on this tree, and a lockfile rebuilt with `node_modules` in place
+  loses the macOS binaries. It takes minor and patch releases at least 3 days old, for the repo and
+  for `extension-test/` (GitHub alerts on both lockfiles), and lists the majors it left. Then run
+  the checks, builds and e2e, because CI on `main` deploys the site.
+- `overrides` in `package.json` replace vulnerable versions that other packages still pin. When
+  one of those packages updates, try removing its override. `node-gyp` is there because 12 can't
+  unpack Electron's headers with `tar` 8, which breaks `npm install` on a Mac.
+- `web-ext lint` crashes with the `domutils` override (its `cheerio` needs version 3). Nothing here
+  uses it; publishing uses `web-ext sign`, which works. To lint, run `npx web-ext lint` from outside
+  the repo.
+- Held back on purpose: `typescript` 5 (typescript-eslint and `astro check` don't support 7),
+  `@types/node` 24, `tailwindcss` 3 for `tas/`, the extension and the native app (4 changes the
+  config and class names; the site is on 4 already), and `@astrojs/cloudflare` 14 (15 replaces
+  `site/wrangler.toml` with `cloudflare.config.ts`, so the deploy has to change with it).
 
 ## Rules and gotchas
 

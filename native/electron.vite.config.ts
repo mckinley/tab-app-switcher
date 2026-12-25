@@ -1,6 +1,6 @@
 import { resolve } from 'path'
 import { execSync } from 'child_process'
-import { defineConfig, externalizeDepsPlugin } from 'electron-vite'
+import { defineConfig } from 'electron-vite'
 import { loadEnv } from 'vite'
 import react from '@vitejs/plugin-react'
 
@@ -18,7 +18,6 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '')
   return {
     main: {
-      plugins: [externalizeDepsPlugin()],
       define: {
         'process.env.GIT_COMMIT_HASH': JSON.stringify(gitCommitHash())
       },
@@ -28,9 +27,7 @@ export default defineConfig(({ mode }) => {
         }
       }
     },
-    preload: {
-      plugins: [externalizeDepsPlugin()]
-    },
+    preload: {},
     renderer: {
       server: { port: parseInt(env.PORT ?? '', 10) || 4607 },
       build: {

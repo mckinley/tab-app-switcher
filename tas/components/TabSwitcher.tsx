@@ -42,7 +42,7 @@ interface TabSwitcherProps {
    */
   onVisibleTabsChange?: (visibleTabs: Tab[], searchQuery: string) => void
   /** Lets the parent focus or blur the search box (the native app's search shortcut) */
-  searchInputRef?: RefObject<HTMLInputElement>
+  searchInputRef?: RefObject<HTMLInputElement | null>
 }
 
 export const TabSwitcher = ({

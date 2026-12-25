@@ -6,7 +6,7 @@
  */
 
 /* eslint-disable react-refresh/only-export-components -- Exports context alongside provider */
-import { createContext, useState, useEffect, useCallback, type ReactNode } from "react"
+import { createContext, useState, useEffect, useCallback, type ReactNode, type JSX } from "react"
 import type { Tab, BrowserType } from "../../types/tabs"
 import type { SyncStatus } from "../../components/settings/SettingsSync"
 import type { CommonSettings } from "../settings/types"

@@ -4,7 +4,7 @@
  * Handles layout, sizing, and escape key to close.
  * Used by extension popup, tabs page, and native overlay.
  */
-import type { ReactNode } from "react"
+import type { JSX, ReactNode } from "react"
 import { cn } from "@tab-app-switcher/ui/lib/utils"
 import { useEscapeKey } from "../lib/platform"
 

@@ -59,6 +59,9 @@ export default defineConfig({
       : {}),
   }),
   vite: () => ({
+    // The browsers Vite 7 built for. Vite 8's default starts at Firefox 114, but the add-on
+    // supports Firefox from 109 (strict_min_version above).
+    build: { target: ["chrome107", "edge107", "firefox104", "safari16"] },
     resolve: {
       alias: {
         "@tas": path.resolve(__dirname, "../tas"),

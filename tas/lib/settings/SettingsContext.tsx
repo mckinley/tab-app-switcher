@@ -6,7 +6,7 @@
  */
 
 /* eslint-disable react-refresh/only-export-components -- Exports context alongside provider */
-import { createContext, useState, useEffect, type ReactNode } from "react"
+import { createContext, useState, useEffect, type ReactNode, type JSX } from "react"
 import type { CommonSettings, SettingsAdapter, SettingsContextValue } from "./types"
 
 /**

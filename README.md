@@ -31,14 +31,15 @@ npm run dev:native      # Run the native app
 
 ## Common Commands
 
-| Command                     | Description                                 |
-| --------------------------- | ------------------------------------------- |
-| `npm run dev:site`          | Start the website                           |
-| `npm run dev:extension`     | Start the browser extension                 |
-| `npm run dev:native`        | Start the native Electron app               |
-| `npm run build:all`         | Build all projects                          |
-| `npm run prep`              | Format and fix lint (run before committing) |
-| `npm run release <version>` | Release new version (see below)             |
+| Command                     | Description                                   |
+| --------------------------- | --------------------------------------------- |
+| `npm run dev:site`          | Start the website                             |
+| `npm run dev:extension`     | Start the browser extension                   |
+| `npm run dev:native`        | Start the native Electron app                 |
+| `npm run build:all`         | Build all projects                            |
+| `npm run prep`              | Format and fix lint (run before committing)   |
+| `npm run deps:update`       | Update dependencies and rebuild the lockfiles |
+| `npm run release <version>` | Release new version (see below)               |
 
 ## Releasing
 

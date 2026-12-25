@@ -5,7 +5,7 @@
  * Should be used inside a PlatformProvider.
  */
 
-import type { ReactNode } from "react"
+import type { JSX, ReactNode } from "react"
 import { useApplyTheme } from "./hooks"
 
 interface ThemeApplierProps {

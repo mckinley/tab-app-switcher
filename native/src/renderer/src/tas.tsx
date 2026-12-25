@@ -1,4 +1,4 @@
-import { StrictMode, useState, useMemo, useRef } from 'react'
+import { StrictMode, useState, useMemo, useRef, type JSX } from 'react'
 import { createRoot } from 'react-dom/client'
 import { TabSwitcher } from '@tas/components/TabSwitcher'
 import { DEFAULT_KEYBOARD_SETTINGS } from '@tas/types/tabs'

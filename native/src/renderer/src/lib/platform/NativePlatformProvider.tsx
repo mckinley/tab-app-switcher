@@ -5,7 +5,7 @@
  * Automatically applies theme from settings.
  */
 
-import type { ReactNode } from 'react'
+import type { JSX, ReactNode } from 'react'
 import { PlatformProvider, ThemeApplier } from '@tas/lib/platform'
 import type { PlatformAdapter } from '@tas/lib/platform'
 import type { NativeSettings } from '@tas/lib/settings'

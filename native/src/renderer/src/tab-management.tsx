@@ -1,4 +1,4 @@
-import { StrictMode } from 'react'
+import { StrictMode, type JSX } from 'react'
 import { createRoot } from 'react-dom/client'
 import { TabManagement } from '@tas/components/TabManagement'
 import { PRODUCTION_API_BASE, setAuthPlatform } from '@tas/utils/appAuth'
